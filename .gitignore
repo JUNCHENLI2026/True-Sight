@@ -8,3 +8,21 @@
 .httr-oauth
 .DS_Store
 .quarto
+
+# Python 虚拟环境
+.venv/
+venv/
+__pycache__/
+
+# 环境变量 
+.env
+
+# 数据库文件 
+*.db
+*.sqlite
+lol_stats.db
+
+# Quarto 渲染生成的静态网站文件夹
+_site/
+
+.DS_Store
