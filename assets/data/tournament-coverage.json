@@ -1,0 +1,505 @@
+{
+  "schema_version": "1.0",
+  "collected_at_utc": "2026-12-01T11:00:48.019438+00:00",
+  "unit": "tournament stage/group",
+  "description_zh": "同一赛事的不同阶段或组别分别计数，样本量统计涵盖本轮已采集的已结束系列赛。",
+  "tournaments": [
+    {
+      "tournament": "EMEA Masters - Summer 2026 (Swiss: Swiss)",
+      "collected_series": 93,
+      "valid_series": 93,
+      "collected_games": 126,
+      "structurally_complete_games": 126
+    },
+    {
+      "tournament": "LPL - Split 3 2026 (Group Stage: Group Ascend)",
+      "collected_series": 54,
+      "valid_series": 51,
+      "collected_games": 132,
+      "structurally_complete_games": 123
+    },
+    {
+      "tournament": "LEC - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 45,
+      "valid_series": 45,
+      "collected_games": 106,
+      "structurally_complete_games": 106
+    },
+    {
+      "tournament": "La Ligue Française - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 35,
+      "valid_series": 35,
+      "collected_games": 35,
+      "structurally_complete_games": 35
+    },
+    {
+      "tournament": "Circuito Desafiante - Split 2 2026 (Regular Season: Regular Season)",
+      "collected_series": 33,
+      "valid_series": 33,
+      "collected_games": 33,
+      "structurally_complete_games": 33
+    },
+    {
+      "tournament": "Worlds - 2026 (Swiss: Swiss)",
+      "collected_series": 33,
+      "valid_series": 33,
+      "collected_games": 51,
+      "structurally_complete_games": 51
+    },
+    {
+      "tournament": "Liga Portuguesa - Summer 2026 (Swiss: Swiss)",
+      "collected_series": 29,
+      "valid_series": 29,
+      "collected_games": 49,
+      "structurally_complete_games": 48
+    },
+    {
+      "tournament": "CBLOL - Split 2 2026 (Regular Season: Regular Season)",
+      "collected_series": 28,
+      "valid_series": 27,
+      "collected_games": 62,
+      "structurally_complete_games": 60
+    },
+    {
+      "tournament": "Hitpoint Masters - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 28,
+      "valid_series": 28,
+      "collected_games": 58,
+      "structurally_complete_games": 58
+    },
+    {
+      "tournament": "LCS - Split 3 2026 (Regular Season: Regular Season)",
+      "collected_series": 28,
+      "valid_series": 28,
+      "collected_games": 64,
+      "structurally_complete_games": 64
+    },
+    {
+      "tournament": "NLC - Summer 2026 (Swiss: Swiss)",
+      "collected_series": 25,
+      "valid_series": 25,
+      "collected_games": 54,
+      "structurally_complete_games": 54
+    },
+    {
+      "tournament": "LoL Italian Tournament - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 24,
+      "valid_series": 24,
+      "collected_games": 24,
+      "structurally_complete_games": 24
+    },
+    {
+      "tournament": "Road of Legends - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 22,
+      "valid_series": 21,
+      "collected_games": 52,
+      "structurally_complete_games": 50
+    },
+    {
+      "tournament": "NACL - Summer 2026 (Group Stage: Alpha Group)",
+      "collected_series": 21,
+      "valid_series": 21,
+      "collected_games": 52,
+      "structurally_complete_games": 52
+    },
+    {
+      "tournament": "LCK - Split 3 2026 (Groups: Rise Group)",
+      "collected_series": 20,
+      "valid_series": 19,
+      "collected_games": 49,
+      "structurally_complete_games": 46
+    },
+    {
+      "tournament": "Rift Legends - Summer 2026 (Round 1: Round 1)",
+      "collected_series": 20,
+      "valid_series": 20,
+      "collected_games": 48,
+      "structurally_complete_games": 48
+    },
+    {
+      "tournament": "LCK - Split 3 2026 (Groups: Legend Group)",
+      "collected_series": 19,
+      "valid_series": 18,
+      "collected_games": 47,
+      "structurally_complete_games": 45
+    },
+    {
+      "tournament": "EMEA Masters - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 18,
+      "valid_series": 18,
+      "collected_games": 67,
+      "structurally_complete_games": 67
+    },
+    {
+      "tournament": "LES - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 18,
+      "valid_series": 18,
+      "collected_games": 41,
+      "structurally_complete_games": 41
+    },
+    {
+      "tournament": "LCP - Split 3 2026 (Swiss: Swiss)",
+      "collected_series": 16,
+      "valid_series": 16,
+      "collected_games": 45,
+      "structurally_complete_games": 45
+    },
+    {
+      "tournament": "Esports Balkan League - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 15,
+      "valid_series": 15,
+      "collected_games": 37,
+      "structurally_complete_games": 37
+    },
+    {
+      "tournament": "Circuito Desafiante - Split 2 2026 (Playoffs: Playoffs)",
+      "collected_series": 14,
+      "valid_series": 14,
+      "collected_games": 42,
+      "structurally_complete_games": 42
+    },
+    {
+      "tournament": "La Ligue Française - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 14,
+      "valid_series": 14,
+      "collected_games": 37,
+      "structurally_complete_games": 37
+    },
+    {
+      "tournament": "NACL - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 14,
+      "valid_series": 14,
+      "collected_games": 47,
+      "structurally_complete_games": 47
+    },
+    {
+      "tournament": "NLC - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 14,
+      "valid_series": 14,
+      "collected_games": 36,
+      "structurally_complete_games": 36
+    },
+    {
+      "tournament": "TCL - Summer 2026 (Play-Ins: Play-Ins)",
+      "collected_series": 13,
+      "valid_series": 11,
+      "collected_games": 30,
+      "structurally_complete_games": 27
+    },
+    {
+      "tournament": "LPL - Split 3 2026 (Group Stage: Group Nirvana)",
+      "collected_series": 12,
+      "valid_series": 10,
+      "collected_games": 30,
+      "structurally_complete_games": 24
+    },
+    {
+      "tournament": "LPL - Split 3 2026 (Playoffs: Playoffs)",
+      "collected_series": 12,
+      "valid_series": 11,
+      "collected_games": 49,
+      "structurally_complete_games": 46
+    },
+    {
+      "tournament": "CBLOL - Split 2 2026 (Playoffs: Playoffs)",
+      "collected_series": 10,
+      "valid_series": 10,
+      "collected_games": 40,
+      "structurally_complete_games": 40
+    },
+    {
+      "tournament": "Hellenic Legends League - Summer 2026 (Regular Season: Regular Season)",
+      "collected_series": 10,
+      "valid_series": 9,
+      "collected_games": 20,
+      "structurally_complete_games": 18
+    },
+    {
+      "tournament": "KeSPA Cup - 2026 (Play-Ins: Play-Ins)",
+      "collected_series": 10,
+      "valid_series": 10,
+      "collected_games": 26,
+      "structurally_complete_games": 26
+    },
+    {
+      "tournament": "LCK - Split 3 2026 (Regional Championship: Regional Championship)",
+      "collected_series": 10,
+      "valid_series": 9,
+      "collected_games": 41,
+      "structurally_complete_games": 36
+    },
+    {
+      "tournament": "LCS - Split 3 2026 (Playoffs: Playoffs)",
+      "collected_series": 10,
+      "valid_series": 10,
+      "collected_games": 39,
+      "structurally_complete_games": 39
+    },
+    {
+      "tournament": "LoL Italian Tournament - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 10,
+      "valid_series": 10,
+      "collected_games": 34,
+      "structurally_complete_games": 34
+    },
+    {
+      "tournament": "TCL - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 10,
+      "valid_series": 10,
+      "collected_games": 37,
+      "structurally_complete_games": 37
+    },
+    {
+      "tournament": "Prime League - Summer 2026 (Group Stage: Group A)",
+      "collected_series": 9,
+      "valid_series": 8,
+      "collected_games": 24,
+      "structurally_complete_games": 22
+    },
+    {
+      "tournament": "Hellenic Legends League - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 8,
+      "valid_series": 8,
+      "collected_games": 28,
+      "structurally_complete_games": 28
+    },
+    {
+      "tournament": "Hitpoint Masters - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 8,
+      "valid_series": 8,
+      "collected_games": 28,
+      "structurally_complete_games": 28
+    },
+    {
+      "tournament": "KeSPA Cup - 2026 (Group Stage: Alpha Group)",
+      "collected_series": 8,
+      "valid_series": 8,
+      "collected_games": 8,
+      "structurally_complete_games": 8
+    },
+    {
+      "tournament": "LEC - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 8,
+      "valid_series": 8,
+      "collected_games": 31,
+      "structurally_complete_games": 31
+    },
+    {
+      "tournament": "LRN - Split 2 2026 (Playoffs: Playoffs)",
+      "collected_series": 8,
+      "valid_series": 8,
+      "collected_games": 31,
+      "structurally_complete_games": 31
+    },
+    {
+      "tournament": "Liga Portuguesa - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 8,
+      "valid_series": 7,
+      "collected_games": 30,
+      "structurally_complete_games": 26
+    },
+    {
+      "tournament": "Prime League - Summer 2026 (Group Stage: Group B)",
+      "collected_series": 8,
+      "valid_series": 8,
+      "collected_games": 21,
+      "structurally_complete_games": 21
+    },
+    {
+      "tournament": "Prime League - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 8,
+      "valid_series": 7,
+      "collected_games": 35,
+      "structurally_complete_games": 30
+    },
+    {
+      "tournament": "Road of Legends - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 8,
+      "valid_series": 8,
+      "collected_games": 23,
+      "structurally_complete_games": 23
+    },
+    {
+      "tournament": "CBLOL - Promotion 2026 (Regional Qualifier: Regional Qualifier)",
+      "collected_series": 7,
+      "valid_series": 7,
+      "collected_games": 25,
+      "structurally_complete_games": 25
+    },
+    {
+      "tournament": "DCGI - 2026 (Playoffs: Playoffs)",
+      "collected_series": 7,
+      "valid_series": 5,
+      "collected_games": 32,
+      "structurally_complete_games": 22
+    },
+    {
+      "tournament": "Esports Balkan League - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 7,
+      "valid_series": 7,
+      "collected_games": 20,
+      "structurally_complete_games": 20
+    },
+    {
+      "tournament": "LCS - Promotion 2026 (Regional Qualifier: Regional Championship)",
+      "collected_series": 7,
+      "valid_series": 7,
+      "collected_games": 23,
+      "structurally_complete_games": 23
+    },
+    {
+      "tournament": "LRS - Split 2 2026 (Playoffs: Playoffs)",
+      "collected_series": 7,
+      "valid_series": 7,
+      "collected_games": 26,
+      "structurally_complete_games": 26
+    },
+    {
+      "tournament": "Rift Legends - Summer 2026 (Round 2: Round 2)",
+      "collected_series": 7,
+      "valid_series": 7,
+      "collected_games": 16,
+      "structurally_complete_games": 16
+    },
+    {
+      "tournament": "Worlds - 2026 (Knockouts: Knockouts)",
+      "collected_series": 7,
+      "valid_series": 7,
+      "collected_games": 25,
+      "structurally_complete_games": 25
+    },
+    {
+      "tournament": "LCP - Split 3 2026 (Playoffs: Playoffs)",
+      "collected_series": 6,
+      "valid_series": 6,
+      "collected_games": 22,
+      "structurally_complete_games": 22
+    },
+    {
+      "tournament": "LJL - Summer 2026 (Regional Championship: Regional Championship)",
+      "collected_series": 6,
+      "valid_series": 6,
+      "collected_games": 24,
+      "structurally_complete_games": 24
+    },
+    {
+      "tournament": "Worlds - 2026 (Play-Ins: Play-Ins)",
+      "collected_series": 6,
+      "valid_series": 6,
+      "collected_games": 22,
+      "structurally_complete_games": 22
+    },
+    {
+      "tournament": "EMEA Masters - Summer 2026 (Play-Ins: Group A)",
+      "collected_series": 5,
+      "valid_series": 5,
+      "collected_games": 13,
+      "structurally_complete_games": 13
+    },
+    {
+      "tournament": "EMEA Masters - Summer 2026 (Play-Ins: Group B)",
+      "collected_series": 5,
+      "valid_series": 5,
+      "collected_games": 12,
+      "structurally_complete_games": 12
+    },
+    {
+      "tournament": "EMEA Masters - Summer 2026 (Play-Ins: Group C)",
+      "collected_series": 5,
+      "valid_series": 5,
+      "collected_games": 11,
+      "structurally_complete_games": 11
+    },
+    {
+      "tournament": "EMEA Masters - Summer 2026 (Play-Ins: Group D)",
+      "collected_series": 5,
+      "valid_series": 5,
+      "collected_games": 11,
+      "structurally_complete_games": 11
+    },
+    {
+      "tournament": "LCP P&R - 2026 (Regional Qualifier: Regional Qualifier)",
+      "collected_series": 5,
+      "valid_series": 5,
+      "collected_games": 18,
+      "structurally_complete_games": 18
+    },
+    {
+      "tournament": "Esports Balkan League - Summer 2026 (Regional Finals: Regional Finals)",
+      "collected_series": 4,
+      "valid_series": 4,
+      "collected_games": 17,
+      "structurally_complete_games": 17
+    },
+    {
+      "tournament": "LES - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 4,
+      "valid_series": 4,
+      "collected_games": 14,
+      "structurally_complete_games": 14
+    },
+    {
+      "tournament": "Rift Legends - Summer 2026 (Playoffs: Playoffs)",
+      "collected_series": 4,
+      "valid_series": 4,
+      "collected_games": 15,
+      "structurally_complete_games": 15
+    },
+    {
+      "tournament": "Circuito Desafiante - Split 2 2026 (Play-Ins: Play In Knockouts)",
+      "collected_series": 3,
+      "valid_series": 3,
+      "collected_games": 7,
+      "structurally_complete_games": 7
+    },
+    {
+      "tournament": "KeSPA Cup - 2026 (Knockouts: Knockouts)",
+      "collected_series": 3,
+      "valid_series": 2,
+      "collected_games": 10,
+      "structurally_complete_games": 6
+    },
+    {
+      "tournament": "LCK - Split 3 2026 (Play-Ins: Play-Ins)",
+      "collected_series": 3,
+      "valid_series": 3,
+      "collected_games": 14,
+      "structurally_complete_games": 14
+    },
+    {
+      "tournament": "LCP - Split 3 2026 (Play-Ins: Play-Ins)",
+      "collected_series": 3,
+      "valid_series": 3,
+      "collected_games": 13,
+      "structurally_complete_games": 13
+    },
+    {
+      "tournament": "LES - Summer 2026 (Regional Finals: Regional Finals)",
+      "collected_series": 3,
+      "valid_series": 3,
+      "collected_games": 12,
+      "structurally_complete_games": 12
+    },
+    {
+      "tournament": "LPL - Split 3 2026 (Regional Qualifier: Regional Qualifier)",
+      "collected_series": 3,
+      "valid_series": 3,
+      "collected_games": 12,
+      "structurally_complete_games": 12
+    },
+    {
+      "tournament": "LPL - Split 3 2026 (Playoffs Play-in: Knights Rivals: Playoffs Play-in: Knights Rivals)",
+      "collected_series": 2,
+      "valid_series": 0,
+      "collected_games": 3,
+      "structurally_complete_games": 0
+    },
+    {
+      "tournament": "NACL - Summer 2026 (Play In Knockouts: Play In Knockouts)",
+      "collected_series": 2,
+      "valid_series": 2,
+      "collected_games": 6,
+      "structurally_complete_games": 6
+    }
+  ]
+}
