@@ -8,3 +8,9 @@
 .httr-oauth
 .DS_Store
 .quarto
+
+/.local-data/
+/.env
+
+
+/scripts/__pycache__/
