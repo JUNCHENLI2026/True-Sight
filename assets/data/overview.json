@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-01T12:12:47.455327+00:00",
+  "collected_at_utc": "2026-12-01T11:00:48.019438+00:00",
+  "title": "TrueSight LoL research data coverage",
+  "source": "Riot Open Access powered by GRID",
+  "attribution": "Official Riot Esports Data powered by GRID",
+  "endorsement_notice": "TrueSight and any product on it are not endorsed or sponsored by Riot Games or GRID.",
+  "scope": {
+    "game": "League of Legends",
+    "selection": "Most recent 1,000 official series in the retrieved catalog, excluding GRID-TEST",
+    "catalog_series": 8824,
+    "requested_series": 1000,
+    "saved_states": 995,
+    "finished_series": 994,
+    "unavailable_states": 5,
+    "excluded_unfinished_series": 0,
+    "scheduled_date_range_utc": {
+      "earliest": "2026-07-22T21:00:00Z",
+      "latest": "2026-11-14T19:00:00Z"
+    }
+  },
+  "sample_counts": {
+    "tournament_groups": 71,
+    "finished_series": 994,
+    "valid_series": 972,
+    "invalid_series": 22,
+    "games": 2422,
+    "player_game_records": 24261,
+    "distinct_players": 1262,
+    "draft_actions": 48353,
+    "structurally_complete_games": 2356,
+    "analysis_player_game_records": 23560,
+    "analysis_draft_actions": 47053
+  },
+  "quality": {
+    "sqlite_integrity": "ok",
+    "duplicate_player_keys": 0,
+    "player_records_without_role": 24261,
+    "player_records_without_champion": 53,
+    "games_with_player_count_not_ten": 51,
+    "game_validity_not_requested": 2422,
+    "damage_target_scope_verified": false,
+    "historical_15_minute_snapshots_verified": false,
+    "patches": [
+      "16.14",
+      "16.15",
+      "16.16",
+      "16.17",
+      "16.18",
+      "16.20",
+      "16.22"
+    ],
+    "notes_zh": [
+      "目录记录数不等于已采集或已完成的比赛数。",
+      "全部选手位置缺失，暂不能直接进行同位置比较。",
+      "单局有效性字段未纳入兼容查询，不能由结构完整推断官方有效性。",
+      "分析视图要求系列赛有效、每局两队各五名有英雄信息的不同选手。",
+      "BP 分析视图还要求二十条顺序不同的 BP 操作。",
+      "伤害对象口径和历史十五分钟快照尚未确认。",
+      "本文件发布样本规模与质量统计，不提供显著性结论。"
+    ]
+  }
+}

@@ -1,9 +1,0 @@
-[
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "TrueSight | 英雄联盟职业赛场数据可信度分析",
-    "section": "",
-    "text": "TrueSight | 英雄联盟职业赛场数据可信度分析\n\n\n LEAGUE OF LEGENDS · ESPORTS ANALYTICS\n看见表现。更看清真相。\n一个数字，能说明多少实力？从样本量到统计不确定性，TrueSight 让每一次赛场判断，都有更清晰的依据。\n探索可信度演示 ↗了解分析方法 ↓\n独立研究项目统计驱动非商业用途\n\n\n THE SIGNAL LAB模拟数据演示\nBEYOND THE SCOREBOARD差距，真的存在吗？↗\n分均伤害分均经济参团率\n分均伤害 · DPM均值与 95% 置信区间\n\n\n选手 AN = 18642\n选手 BN = 24668\n500600700800\n\n 点估计↔ 估计的不确定范围\n≈数字有高低，证据仍需检验。区间呈现估计的不确定性。差异是否显著，需要结合差值检验判断。\n交互概念预览 · 全部数值为人工模拟 · 尚未接入赛事数据\n\n\n让讨论回到证据。样本规模 Sample size估计区间 Uncertainty比赛情境 Context\n\nA CLEARER VIEW OF THE GAME从数据，到有依据的理解。围绕职业赛场的三个核心问题，构建可解释的分析视角。\n\nMETRIC RELIABILITY哪些指标，值得相信？通过分半可靠性与样本稳定性，理解一个指标何时开始具有参考价值。指标准确性与稳定性研究 ↗\nPLAYER COMPARISON领先，还是样本的巧合？结合同位置、同情境与估计区间，观察选手表现的差距和不确定性。体验对比视角 ↗\nDRAFT & FEARLESS选择背后，藏着什么？结合英雄可用池、版本与系列赛进程，探索 BP 优先级和阵容资源消耗。选阵策略与英雄池研究 ↗\n以上为项目规划中的分析方向，完整分析模块将在后续阶段建设。\n\n\nBUILT ON EVIDENCE每一个结论，都应该经得起追问。TrueSight 关注数字是如何产生的，也关注它能支持怎样的判断。将方法、样本与局限，一起带到分析台前。查看数据使用原则 ↘\n01让小样本得到合理校正规划采用经验贝叶斯收缩，将个体表现与同位置整体分布结合，缓解少量出场带来的估计波动。02让不确定性清晰可见以 Bootstrap 区间呈现估计范围，并结合适当的差异检验。区间重叠本身不能直接判定显著性。03让比较回到比赛情境关注位置、版本、对手及英雄可用性，在 Fearless 赛制中将已消耗的英雄纳入分析背景。\n\nDATA WITH RESPONSIBILITY尊重数据，也尊重赛场。项目计划通过 Riot Open Access powered by GRID 获取延迟官方赛事数据，用于非商业研究与可视化分析。当前首页仅使用模拟示例。正式接入后遵循数据署名及展示要求，保护 API 密钥，仅展示获准的分析结果。数据用途排除博彩，并遵守 AI 使用限制。\n◎ TRUESIGHT看清数据，读懂赛场。回到顶部 ↑© 2026 TrueSight · 独立非商业研究项目TrueSight and any product on it are not endorsed or sponsored by Riot Games or GRID."
-  }
-]
