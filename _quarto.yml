@@ -1,21 +1,20 @@
 project:
   type: website
+  render:
+    - index.qmd
 
 website:
-  title: "True Sight"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+  title: "TrueSight"
+  search: false
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: darkly
     css: styles.css
-    toc: true
+    toc: false
+    page-layout: custom
+    include-after-body: home.js
+    lang: zh-CN
+    title-block-style: none
 
-editor: visual
-
+editor: source
