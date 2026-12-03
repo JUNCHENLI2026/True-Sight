@@ -1,0 +1,69 @@
+[
+  {
+    "id": "rosters",
+    "url": "https://www.sheepesports.com/en/all/transfers/worlds",
+    "web_content_verified": true,
+    "verified_date_local": "2026-12-03",
+    "timezone": "Asia/Shanghai",
+    "supports": "Event roster positions; superseded entries explicitly corrected",
+    "http_status": 403,
+    "http_note": "Direct automated request blocked or unavailable; web content verification recorded separately.",
+    "checked_at_utc": "2026-12-03T08:23:05.024219+00:00"
+  },
+  {
+    "id": "tes_substitution",
+    "url": "https://www.sheepesports.com/fr/articles/zuian-unable-to-start-for-top-esports-at-worlds-due-to-visa-issues-369-returns/en",
+    "web_content_verified": true,
+    "verified_date_local": "2026-12-03",
+    "timezone": "Asia/Shanghai",
+    "supports": "369 replacing top laner ZUIAN",
+    "http_status": 403,
+    "http_note": "Direct automated request blocked or unavailable; web content verification recorded separately.",
+    "checked_at_utc": "2026-12-03T08:23:05.312674+00:00"
+  },
+  {
+    "id": "curse_alias",
+    "url": "https://www.gosugamers.net/lol/news/79319-league-of-legends-worlds-2026-debutants-23-players-making-their-first-worlds-appearance",
+    "web_content_verified": true,
+    "verified_date_local": "2026-12-03",
+    "timezone": "Asia/Shanghai",
+    "supports": "Curse is LOS jungler and previously named DOOM",
+    "http_status": 200,
+    "resolved_url": "https://www.gosugamers.net/lol/news/79319-league-of-legends-worlds-2026-debutants-23-players-making-their-first-worlds-appearance",
+    "content_type": "text/html; charset=utf-8",
+    "checked_at_utc": "2026-12-03T08:23:05.697230+00:00"
+  },
+  {
+    "id": "worlds_format",
+    "url": "https://lolesports.com/en-GB/news/worlds-2026-primer",
+    "web_content_verified": true,
+    "verified_date_local": "2026-12-03",
+    "timezone": "Asia/Shanghai",
+    "supports": "Worlds stages and match formats",
+    "http_status": 200,
+    "resolved_url": "https://lolesports.com/en-GB/news/worlds-2026-primer",
+    "content_type": "text/html; charset=utf-8",
+    "checked_at_utc": "2026-12-03T08:23:05.960689+00:00"
+  },
+  {
+    "id": "fearless_rule",
+    "url": "https://lolesports.com/en-SG/news/fearless-draft-takes-over-2025",
+    "web_content_verified": true,
+    "verified_date_local": "2026-12-03",
+    "timezone": "Asia/Shanghai",
+    "supports": "Prior picks unavailable to both teams; 2025 explanation, 2026 exception details pending",
+    "http_status": 200,
+    "resolved_url": "https://lolesports.com/en-SG/news/fearless-draft-takes-over-2025",
+    "content_type": "text/html; charset=utf-8",
+    "checked_at_utc": "2026-12-03T08:23:06.258968+00:00"
+  },
+  {
+    "id": "roster_crosscheck",
+    "url": "https://www.theclick.gg/lol-worlds-2026-teams/",
+    "http_status": 403,
+    "web_content_verified": true,
+    "checked_at_utc": "2026-12-03T08:25:15.700766+00:00",
+    "supports": "Worlds starting-five role cross-check; all 80 Swiss player names matched",
+    "access_note": "Content read with web tool; direct automated download returned 403."
+  }
+]

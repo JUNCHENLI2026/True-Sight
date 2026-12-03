@@ -1,8 +1,7 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "collected_at_utc": "2026-12-01T10:10:54.139398+00:00",
   "unit": "tournament stage/group",
-  "description_zh": "同一赛事的不同阶段或组别分别计数，样本量统计涵盖本轮已采集的已结束系列赛。",
   "tournaments": [
     {
       "tournament": "EMEA Masters - Summer 2026 (Swiss: Swiss)",
