@@ -32,3 +32,31 @@ truesight/
 ├── about.qmd           # 关于页面
 ├── _quarto.yml         # Quarto 网站配置
 └── DATABASE_SCHEMA.md  # 数据库结构字典 (详解表关联与字段)
+*(Official Riot Esports Data powered by GRID)*
+```
+
+## 整理后的数据与 RStudio 使用
+
+清理规则与字段说明见 [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md)。新增文件位于 scripts、metadata、assets/data。
+
+1. 在 RStudio 打开 `True Sight.Rproj`。
+2. 首次使用执行 `install.packages("jsonlite")`。
+3. 执行 `source("scripts/read_data.R")` 读取现有数据；本机另可执行 `source("scripts/update_data.R")` 重新清理并生成公开汇总。
+4. 在 Environment 查看 `truesight`：`players` 为本机选手逐局表，`region_stage` 为赛区与赛段汇总，`coverage` 为赛事覆盖，`quality` 为质量记录。
+5. 在 Git 面板核对修改后 Commit，再 Pull，同步成功后 Push。遇到冲突先处理冲突，再 Push。
+
+本轮清理保留 965 个系列赛、2,356 局、23,560 条选手记录；完整 BP 2,318 局，部分 BP 38 局。位置为外部阵容补充，单局官方有效性未知。模型和分组比较需按指标筛选质量标记与样本量。
+
+```r
+source("scripts/read_data.R")
+View(truesight$region_stage)
+if (!is.null(truesight$players)) {
+  analysis_sample <- subset(truesight$players,
+    competition_region == "LCK" & share_metrics_valid == 1)
+  View(analysis_sample)
+}
+```
+
+GitHub 提交内容包括清理脚本、来源元数据和公开汇总。原始数据、干净逐局表、审计明细、密钥与 R 工作区受忽略规则保护。协作者可读取公开汇总；逐局分析需自行取得获授权的本地数据。GitHub 网页本身不运行 R 代码。
+
+重新清理需要 Python 3。本机已配置路径；其他电脑可设置 `Sys.setenv(TRUE_SIGHT_PYTHON = "Python可执行文件的完整路径")`。

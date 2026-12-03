@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "cleaning_rule_version": "2.0",
+  "files": {
+    "data-quality.json": "560e1d68e5995fd7f10dc04a9aec857864cfa88794529a668d3b9325ee81764f",
+    "overview.json": "2885b4952b5c4c0b3dc83285958e927f2cffdfb548782703a812b4ddc625a4f3",
+    "region-stage-summary.json": "166ded95d746f0a4b806a8e156e1435b1abe333bb35718dc36c6a063cdd4f0f7",
+    "tournament-coverage.json": "8572b648cf98401d31ac0a8c77e8ca0960067e71738e90d076de09392527778c"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.0",
+  "cleaning_rule_version": "2.0",
+  "generated_at_utc": "2026-12-03T09:23:18.205605+00:00",
+  "raw_games": 2422,
+  "clean_games": 2356,
+  "clean_series": 965,
+  "clean_player_records": 23560,
+  "excluded_games": 66,
+  "exclusion_reason_counts": {
+    "series_not_valid": 63,
+    "incomplete_or_duplicate_lineup": 3,
+    "invalid_duration": 1,
+    "gold_rate_identity_failed": 1
+  },
+  "share_anomaly_games": 1,
+  "complete_bp_games": 2318,
+  "partial_bp_games": 38,
+  "retained_bp_actions": 47053,
+  "zero_damage_records_retained": 0,
+  "external_role_records": 815,
+  "unknown_game_validity": 2356,
+  "notes_zh": [
+    "单局有效性未知保留为空并显式标记。",
+    "位置补充只适用于 Worlds 2026 常规阵容。",
+    "share_metrics_valid 为零的记录应从占比分析中排除。",
+    "不完整 BP 继续保留，完整 BP 分母按 bp_complete 筛选。",
+    "零伤害本身不作为未出场证据。",
+    "伤害对象口径尚未确认。"
+  ]
+}

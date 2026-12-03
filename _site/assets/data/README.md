@@ -1,34 +1,23 @@
-# TrueSight 网站数据
+# TrueSight 公开数据
 
-此目录可随 TrueSight 项目上传 GitHub，供静态网站读取。内容为赛事覆盖和数据质量的汇总统计。
+本目录保存可随项目提交的赛事覆盖与质量汇总，日期使用 UTC。
 
-## 文件
+| 文件 | 用途 |
+| --- | --- |
+| overview.json | 采集范围、原始与清理后样本数量 |
+| data-quality.json | 清理规则版本、异常与排除计数 |
+| tournament-coverage.json | 按原始赛事阶段/组别汇总覆盖 |
+| region-stage-summary.json | 按赛事赛区标签、届次、赛段及组别汇总 |
+| manifest.json | 上述 JSON 的 SHA-256 校验值 |
 
-- overview.json 包含采集范围、样本数量、有效性和缺失情况。
-- tournament-coverage.json 按赛事阶段或组别统计系列赛及局数。
+当前规则 2.0 的分析样本为 2,356 局、23,560 条选手记录；完整 BP 为 2,318 局，另保留 38 局部分 BP。1 局占比异常单独标记。排除原因可重叠。
 
-数字为本轮采集快照。前端可读取 assets/data/overview.json 和 assets/data/tournament-coverage.json。
-同一赛事不同阶段分别计数。日期使用 UTC，显示到中国时间时应转换为 Asia/Shanghai。
+competition_region 指 GRID 赛事标签；Worlds 为国际赛事，队伍所属赛区需要额外映射。覆盖为采集快照，不能推断完整赛季表现。单局官方有效性未知。位置仅通过外部 Worlds 2026 阵容补充，伤害对象口径仍待确认。
 
-## 使用口径
+具体结构、规则与 RStudio 用法见项目根目录 DATABASE_SCHEMA.md。逐局数据与原始响应保存在被 Git 忽略的 .local-data/grid。
 
-catalog_series 为目录可见数量。
-finished_series 为已保存的已结束系列赛数量。
-valid_series 为其中由 API 标记为有效的系列赛数量。
-structurally_complete_games 为通过当前结构筛选的局数，不能视为官方单局有效性认证。
-player_game_records 是选手逐局条目数量，不是选手人数。
-distinct_players 按 API 选手 ID 去重计数。
-game_validity_not_requested 表示本轮兼容查询没有请求单局有效性。
-全部选手位置缺失。伤害对象口径与历史十五分钟快照尚未确认。
-
-## 发布说明
-
-根据项目提供的条款，公开内容采用研究覆盖与质量汇总。
-赛事原始 JSON 和逐局数据库保存在本地 .local-data/grid，受项目 Git 忽略规则保护。
-正式网页展示 GRID 数据时，按其文档提供的形式加入 GRID 标志，并清晰显示以下署名和非背书声明。
+依据项目提供条款发布研究汇总。正式展示 GRID 数据时须按其文档加入 GRID 标志，并清晰显示：
 
 Official Riot Esports Data powered by GRID
 
 TrueSight and any product on it are not endorsed or sponsored by Riot Games or GRID.
-
-项目用于非商业研究，遵循数据及 AI 使用限制。

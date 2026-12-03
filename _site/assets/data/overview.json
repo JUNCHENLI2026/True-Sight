@@ -1,14 +1,14 @@
 {
-  "schema_version": "1.0",
-  "generated_at_utc": "2026-12-01T11:14:08.827175+00:00",
-  "collected_at_utc": "2026-12-01T11:00:48.019438+00:00",
+  "schema_version": "2.0",
+  "generated_at_utc": "2026-12-03T09:23:18.205605+00:00",
+  "collected_at_utc": "2026-12-01T10:10:54.139398+00:00",
   "title": "TrueSight LoL research data coverage",
   "source": "Riot Open Access powered by GRID",
   "attribution": "Official Riot Esports Data powered by GRID",
   "endorsement_notice": "TrueSight and any product on it are not endorsed or sponsored by Riot Games or GRID.",
   "scope": {
     "game": "League of Legends",
-    "selection": "Most recent 1,000 official series in the retrieved catalog, excluding GRID-TEST",
+    "selection": "Most recent 1,000 official candidate series; GRID-TEST excluded",
     "catalog_series": 8824,
     "requested_series": 1000,
     "saved_states": 995,
@@ -31,34 +31,37 @@
     "draft_actions": 48353,
     "structurally_complete_games": 2356,
     "analysis_player_game_records": 23560,
-    "analysis_draft_actions": 46360
+    "analysis_draft_actions": 47053
   },
   "quality": {
-    "sqlite_integrity": "ok",
-    "duplicate_player_keys": 0,
-    "player_records_without_role": 24261,
-    "player_records_without_champion": 53,
-    "games_with_player_count_not_ten": 51,
-    "game_validity_not_requested": 2422,
-    "damage_target_scope_verified": false,
-    "historical_15_minute_snapshots_verified": false,
-    "patches": [
-      "16.14",
-      "16.15",
-      "16.16",
-      "16.17",
-      "16.18",
-      "16.20",
-      "16.22"
-    ],
+    "schema_version": "2.0",
+    "cleaning_rule_version": "2.0",
+    "generated_at_utc": "2026-12-03T09:23:18.205605+00:00",
+    "raw_games": 2422,
+    "clean_games": 2356,
+    "clean_series": 965,
+    "clean_player_records": 23560,
+    "excluded_games": 66,
+    "exclusion_reason_counts": {
+      "series_not_valid": 63,
+      "incomplete_or_duplicate_lineup": 3,
+      "invalid_duration": 1,
+      "gold_rate_identity_failed": 1
+    },
+    "share_anomaly_games": 1,
+    "complete_bp_games": 2318,
+    "partial_bp_games": 38,
+    "retained_bp_actions": 47053,
+    "zero_damage_records_retained": 0,
+    "external_role_records": 815,
+    "unknown_game_validity": 2356,
     "notes_zh": [
-      "目录记录数不等于已采集或已完成的比赛数。",
-      "全部选手位置缺失，暂不能直接进行同位置比较。",
-      "单局有效性字段未纳入兼容查询，不能由结构完整推断官方有效性。",
-      "分析视图要求系列赛有效、每局两队各五名有英雄信息的不同选手。",
-      "BP 分析视图还要求二十条顺序不同的 BP 操作。",
-      "伤害对象口径和历史十五分钟快照尚未确认。",
-      "本文件发布样本规模与质量统计，不提供显著性结论。"
+      "单局有效性未知保留为空并显式标记。",
+      "位置补充只适用于 Worlds 2026 常规阵容。",
+      "share_metrics_valid 为零的记录应从占比分析中排除。",
+      "不完整 BP 继续保留，完整 BP 分母按 bp_complete 筛选。",
+      "零伤害本身不作为未出场证据。",
+      "伤害对象口径尚未确认。"
     ]
   }
 }

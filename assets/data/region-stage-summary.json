@@ -1,0 +1,905 @@
+{
+  "schema_version": "1.0",
+  "region_definition": "GRID competition label, not nationality",
+  "sample_scope": "Cleaned local snapshot; incomplete season coverage",
+  "groups": [
+    {
+      "competition_region": "CBLOL",
+      "edition": "Promotion 2026",
+      "stage": "Regional Qualifier",
+      "stage_group": "Regional Qualifier",
+      "series": 7,
+      "games": 25,
+      "mean_duration_minutes": 33.203465333333334,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "CBLOL",
+      "edition": "Split 2 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 10,
+      "games": 40,
+      "mean_duration_minutes": 33.54015583333334,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "CBLOL",
+      "edition": "Split 2 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 27,
+      "games": 60,
+      "mean_duration_minutes": 32.587490277777775,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Circuito Desafiante",
+      "edition": "Split 2 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Play In Knockouts",
+      "series": 3,
+      "games": 7,
+      "mean_duration_minutes": 34.326569047619046,
+      "patches": [
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "Circuito Desafiante",
+      "edition": "Split 2 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 14,
+      "games": 42,
+      "mean_duration_minutes": 33.32258531746032,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Circuito Desafiante",
+      "edition": "Split 2 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 33,
+      "games": 33,
+      "mean_duration_minutes": 36.175755555555554,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "DCGI",
+      "edition": "2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 5,
+      "games": 22,
+      "mean_duration_minutes": 31.89847727272727,
+      "patches": [
+        "16.18"
+      ]
+    },
+    {
+      "competition_region": "EMEA Masters",
+      "edition": "Summer 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Group A",
+      "series": 5,
+      "games": 13,
+      "mean_duration_minutes": 36.33588205128205,
+      "patches": [
+        "16.18"
+      ]
+    },
+    {
+      "competition_region": "EMEA Masters",
+      "edition": "Summer 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Group B",
+      "series": 5,
+      "games": 12,
+      "mean_duration_minutes": 28.838168055555556,
+      "patches": [
+        "16.18"
+      ]
+    },
+    {
+      "competition_region": "EMEA Masters",
+      "edition": "Summer 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Group C",
+      "series": 5,
+      "games": 11,
+      "mean_duration_minutes": 30.620392424242425,
+      "patches": [
+        "16.18"
+      ]
+    },
+    {
+      "competition_region": "EMEA Masters",
+      "edition": "Summer 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Group D",
+      "series": 5,
+      "games": 11,
+      "mean_duration_minutes": 26.96012272727273,
+      "patches": [
+        "16.18"
+      ]
+    },
+    {
+      "competition_region": "EMEA Masters",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 18,
+      "games": 67,
+      "mean_duration_minutes": 29.527901990049752,
+      "patches": [
+        "16.18",
+        "16.20"
+      ]
+    },
+    {
+      "competition_region": "EMEA Masters",
+      "edition": "Summer 2026",
+      "stage": "Swiss",
+      "stage_group": "Swiss",
+      "series": 91,
+      "games": 126,
+      "mean_duration_minutes": 32.393924206349205,
+      "patches": [
+        "16.18"
+      ]
+    },
+    {
+      "competition_region": "Esports Balkan League",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 7,
+      "games": 20,
+      "mean_duration_minutes": 31.241511666666668,
+      "patches": [
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "Esports Balkan League",
+      "edition": "Summer 2026",
+      "stage": "Regional Finals",
+      "stage_group": "Regional Finals",
+      "series": 4,
+      "games": 17,
+      "mean_duration_minutes": 30.902408823529413,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Esports Balkan League",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 15,
+      "games": 37,
+      "mean_duration_minutes": 31.57137522522522,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "Hellenic Legends League",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 8,
+      "games": 28,
+      "mean_duration_minutes": 32.09964345238095,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Hellenic Legends League",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 9,
+      "games": 18,
+      "mean_duration_minutes": 27.984869444444442,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "Hitpoint Masters",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 8,
+      "games": 28,
+      "mean_duration_minutes": 28.636916071428573,
+      "patches": [
+        "16.17",
+        "16.18"
+      ]
+    },
+    {
+      "competition_region": "Hitpoint Masters",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 25,
+      "games": 58,
+      "mean_duration_minutes": 30.938879310344827,
+      "patches": [
+        "16.15",
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "KeSPA Cup",
+      "edition": "2026",
+      "stage": "Group Stage",
+      "stage_group": "Alpha Group",
+      "series": 8,
+      "games": 8,
+      "mean_duration_minutes": 29.729491666666668,
+      "patches": [
+        "16.14"
+      ]
+    },
+    {
+      "competition_region": "KeSPA Cup",
+      "edition": "2026",
+      "stage": "Knockouts",
+      "stage_group": "Knockouts",
+      "series": 2,
+      "games": 6,
+      "mean_duration_minutes": 28.49877777777778,
+      "patches": [
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "KeSPA Cup",
+      "edition": "2026",
+      "stage": "Play-Ins",
+      "stage_group": "Play-Ins",
+      "series": 10,
+      "games": 26,
+      "mean_duration_minutes": 32.44553012820513,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "LCK",
+      "edition": "Split 3 2026",
+      "stage": "Groups",
+      "stage_group": "Legend Group",
+      "series": 18,
+      "games": 45,
+      "mean_duration_minutes": 32.67890888888889,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LCK",
+      "edition": "Split 3 2026",
+      "stage": "Groups",
+      "stage_group": "Rise Group",
+      "series": 19,
+      "games": 46,
+      "mean_duration_minutes": 31.984246014492754,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LCK",
+      "edition": "Split 3 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Play-Ins",
+      "series": 3,
+      "games": 14,
+      "mean_duration_minutes": 32.58710357142857,
+      "patches": [
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LCK",
+      "edition": "Split 3 2026",
+      "stage": "Regional Championship",
+      "stage_group": "Regional Championship",
+      "series": 9,
+      "games": 36,
+      "mean_duration_minutes": 34.07781990740741,
+      "patches": [
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LCP",
+      "edition": "Split 3 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Play-Ins",
+      "series": 3,
+      "games": 13,
+      "mean_duration_minutes": 31.47345769230769,
+      "patches": [
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "LCP",
+      "edition": "Split 3 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 6,
+      "games": 22,
+      "mean_duration_minutes": 33.35128409090909,
+      "patches": [
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LCP",
+      "edition": "Split 3 2026",
+      "stage": "Swiss",
+      "stage_group": "Swiss",
+      "series": 16,
+      "games": 45,
+      "mean_duration_minutes": 33.276537777777776,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "LCP P&R",
+      "edition": "2026",
+      "stage": "Regional Qualifier",
+      "stage_group": "Regional Qualifier",
+      "series": 5,
+      "games": 18,
+      "mean_duration_minutes": 32.83796203703704,
+      "patches": [
+        "16.22"
+      ]
+    },
+    {
+      "competition_region": "LCS",
+      "edition": "Promotion 2026",
+      "stage": "Regional Qualifier",
+      "stage_group": "Regional Championship",
+      "series": 7,
+      "games": 23,
+      "mean_duration_minutes": 31.126789855072463,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LCS",
+      "edition": "Split 3 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 10,
+      "games": 39,
+      "mean_duration_minutes": 33.5826452991453,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LCS",
+      "edition": "Split 3 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 28,
+      "games": 64,
+      "mean_duration_minutes": 32.735163802083335,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LEC",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 8,
+      "games": 31,
+      "mean_duration_minutes": 33.17126666666667,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LEC",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 45,
+      "games": 106,
+      "mean_duration_minutes": 34.27132389937107,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LES",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 4,
+      "games": 14,
+      "mean_duration_minutes": 32.09526785714286,
+      "patches": [
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "LES",
+      "edition": "Summer 2026",
+      "stage": "Regional Finals",
+      "stage_group": "Regional Finals",
+      "series": 3,
+      "games": 12,
+      "mean_duration_minutes": 32.318106944444445,
+      "patches": [
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LES",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 18,
+      "games": 41,
+      "mean_duration_minutes": 32.56288495934959,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "LJL",
+      "edition": "Summer 2026",
+      "stage": "Regional Championship",
+      "stage_group": "Regional Championship",
+      "series": 6,
+      "games": 24,
+      "mean_duration_minutes": 32.65391388888889,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LPL",
+      "edition": "Split 3 2026",
+      "stage": "Group Stage",
+      "stage_group": "Group Ascend",
+      "series": 50,
+      "games": 123,
+      "mean_duration_minutes": 32.69979837398374,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LPL",
+      "edition": "Split 3 2026",
+      "stage": "Group Stage",
+      "stage_group": "Group Nirvana",
+      "series": 10,
+      "games": 24,
+      "mean_duration_minutes": 31.34200208333333,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LPL",
+      "edition": "Split 3 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 11,
+      "games": 46,
+      "mean_duration_minutes": 31.58225579710145,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LPL",
+      "edition": "Split 3 2026",
+      "stage": "Regional Qualifier",
+      "stage_group": "Regional Qualifier",
+      "series": 3,
+      "games": 12,
+      "mean_duration_minutes": 34.4368625,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LRN",
+      "edition": "Split 2 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 8,
+      "games": 31,
+      "mean_duration_minutes": 32.73975053763441,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LRS",
+      "edition": "Split 2 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 7,
+      "games": 26,
+      "mean_duration_minutes": 33.9526826923077,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "La Ligue Française",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 14,
+      "games": 37,
+      "mean_duration_minutes": 33.47112477477478,
+      "patches": [
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "La Ligue Française",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 35,
+      "games": 35,
+      "mean_duration_minutes": 34.153240476190476,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "Liga Portuguesa",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 7,
+      "games": 26,
+      "mean_duration_minutes": 30.367002564102563,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Liga Portuguesa",
+      "edition": "Summer 2026",
+      "stage": "Swiss",
+      "stage_group": "Swiss",
+      "series": 29,
+      "games": 48,
+      "mean_duration_minutes": 32.819584722222224,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "LoL Italian Tournament",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 10,
+      "games": 34,
+      "mean_duration_minutes": 33.9253318627451,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "LoL Italian Tournament",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 24,
+      "games": 24,
+      "mean_duration_minutes": 35.710090972222226,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "NACL",
+      "edition": "Summer 2026",
+      "stage": "Group Stage",
+      "stage_group": "Alpha Group",
+      "series": 21,
+      "games": 52,
+      "mean_duration_minutes": 34.35500480769231,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "NACL",
+      "edition": "Summer 2026",
+      "stage": "Play In Knockouts",
+      "stage_group": "Play In Knockouts",
+      "series": 2,
+      "games": 6,
+      "mean_duration_minutes": 34.60539444444444,
+      "patches": [
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "NACL",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 14,
+      "games": 47,
+      "mean_duration_minutes": 33.939525177304965,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "NLC",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 14,
+      "games": 36,
+      "mean_duration_minutes": 29.90321111111111,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "NLC",
+      "edition": "Summer 2026",
+      "stage": "Swiss",
+      "stage_group": "Swiss",
+      "series": 24,
+      "games": 54,
+      "mean_duration_minutes": 32.64859691358025,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "Prime League",
+      "edition": "Summer 2026",
+      "stage": "Group Stage",
+      "stage_group": "Group A",
+      "series": 8,
+      "games": 22,
+      "mean_duration_minutes": 34.23126439393939,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "Prime League",
+      "edition": "Summer 2026",
+      "stage": "Group Stage",
+      "stage_group": "Group B",
+      "series": 8,
+      "games": 21,
+      "mean_duration_minutes": 33.607979365079366,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "Prime League",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 7,
+      "games": 30,
+      "mean_duration_minutes": 33.542211111111115,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Rift Legends",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 4,
+      "games": 15,
+      "mean_duration_minutes": 34.37955111111111,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Rift Legends",
+      "edition": "Summer 2026",
+      "stage": "Round 1",
+      "stage_group": "Round 1",
+      "series": 20,
+      "games": 48,
+      "mean_duration_minutes": 34.99265104166667,
+      "patches": [
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "Rift Legends",
+      "edition": "Summer 2026",
+      "stage": "Round 2",
+      "stage_group": "Round 2",
+      "series": 7,
+      "games": 16,
+      "mean_duration_minutes": 33.064135416666666,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Road of Legends",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 8,
+      "games": 23,
+      "mean_duration_minutes": 29.618027536231885,
+      "patches": [
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Road of Legends",
+      "edition": "Summer 2026",
+      "stage": "Regular Season",
+      "stage_group": "Regular Season",
+      "series": 21,
+      "games": 50,
+      "mean_duration_minutes": 31.057691,
+      "patches": [
+        "16.14",
+        "16.15",
+        "16.16"
+      ]
+    },
+    {
+      "competition_region": "TCL",
+      "edition": "Summer 2026",
+      "stage": "Play-Ins",
+      "stage_group": "Play-Ins",
+      "series": 11,
+      "games": 27,
+      "mean_duration_minutes": 34.48198271604938,
+      "patches": [
+        "16.14",
+        "16.15"
+      ]
+    },
+    {
+      "competition_region": "TCL",
+      "edition": "Summer 2026",
+      "stage": "Playoffs",
+      "stage_group": "Playoffs",
+      "series": 10,
+      "games": 37,
+      "mean_duration_minutes": 32.136989189189194,
+      "patches": [
+        "16.16",
+        "16.17"
+      ]
+    },
+    {
+      "competition_region": "Worlds",
+      "edition": "2026",
+      "stage": "Knockouts",
+      "stage_group": "Knockouts",
+      "series": 7,
+      "games": 25,
+      "mean_duration_minutes": 35.46998266666667,
+      "patches": [
+        "16.20"
+      ]
+    },
+    {
+      "competition_region": "Worlds",
+      "edition": "2026",
+      "stage": "Play-Ins",
+      "stage_group": "Play-Ins",
+      "series": 6,
+      "games": 22,
+      "mean_duration_minutes": 32.980518181818184,
+      "patches": [
+        "16.20"
+      ]
+    },
+    {
+      "competition_region": "Worlds",
+      "edition": "2026",
+      "stage": "Swiss",
+      "stage_group": "Swiss",
+      "series": 33,
+      "games": 51,
+      "mean_duration_minutes": 34.19359117647058,
+      "patches": [
+        "16.20"
+      ]
+    }
+  ]
+}

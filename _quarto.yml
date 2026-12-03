@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - assets/data/**
+    - '!.local-data/**'
   render:
     - index.qmd
 
