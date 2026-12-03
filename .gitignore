@@ -9,8 +9,18 @@
 .DS_Store
 .quarto
 
-/.local-data/
+.venv/
+venv/
+__pycache__/
+/scripts/__pycache__/
+
+.env
 /.env
 
+*.db
+*.sqlite
+lol_stats.db
 
-/scripts/__pycache__/
+_site/
+
+/.local-data/
