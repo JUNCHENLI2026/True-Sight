@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "cleaning_rule_version": "2.0",
   "files": {
-    "data-quality.json": "560e1d68e5995fd7f10dc04a9aec857864cfa88794529a668d3b9325ee81764f",
-    "overview.json": "2885b4952b5c4c0b3dc83285958e927f2cffdfb548782703a812b4ddc625a4f3",
-    "region-stage-summary.json": "166ded95d746f0a4b806a8e156e1435b1abe333bb35718dc36c6a063cdd4f0f7",
-    "tournament-coverage.json": "8572b648cf98401d31ac0a8c77e8ca0960067e71738e90d076de09392527778c"
+    "data-quality.json": "8bcef8030a0860f215840bc35ab164d246675ed615016dd41b98e1ec64704d60",
+    "overview.json": "f892cd8e40574f217f189cfe95a9e6b7a46fd31d823cf77e959b5cc5edaa53e6",
+    "region-stage-summary.json": "b3f210c192436c559baaa0fc3c6ac777ceea83cfa8db55de6e5b57e8cda30a3b",
+    "tournament-coverage.json": "e80d44001c0190ead0e321f368a2bf4f56422fe215d9120afdbf3509e47486ef"
   }
 }

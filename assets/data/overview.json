@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-03T09:23:18.205605+00:00",
-  "collected_at_utc": "2026-12-01T10:10:54.139398+00:00",
+  "generated_at_utc": "2026-12-03T12:01:47.316765+00:00",
+  "collected_at_utc": "2026-12-01T11:00:48.019438+00:00",
   "title": "TrueSight LoL research data coverage",
   "source": "Riot Open Access powered by GRID",
   "attribution": "Official Riot Esports Data powered by GRID",
@@ -14,7 +14,7 @@
     "saved_states": 995,
     "finished_series": 994,
     "unavailable_states": 5,
-    "excluded_unfinished_series": 1,
+    "excluded_unfinished_series": 0,
     "scheduled_date_range_utc": {
       "earliest": "2026-07-22T21:00:00Z",
       "latest": "2026-11-14T19:00:00Z"
@@ -36,7 +36,7 @@
   "quality": {
     "schema_version": "2.0",
     "cleaning_rule_version": "2.0",
-    "generated_at_utc": "2026-12-03T09:23:18.205605+00:00",
+    "generated_at_utc": "2026-12-03T12:01:47.316765+00:00",
     "raw_games": 2422,
     "clean_games": 2356,
     "clean_series": 965,
